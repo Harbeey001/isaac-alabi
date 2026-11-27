@@ -51,7 +51,7 @@ export default function Navbar() {
       </header>
 
       <div className={`mobile-menu ${open ? 'open' : ''}`} aria-hidden={!open}>
-        <div className="mobile-menu-head"><span>Navigation</span><span>AO / 2026</span></div>
+        <div className="mobile-menu-head"><span>Navigation</span><span>ISAAC / 2026</span></div>
         {links.map(([label, id], index) => (
           <a key={id} href={`#${id}`} onClick={closeMenu} style={{ transitionDelay: `${index * 50}ms` }}>
             <span>{label}</span><small>{String(index + 1).padStart(2, '0')}</small>

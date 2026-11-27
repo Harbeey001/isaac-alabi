@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="container">
         <div className="footer-top">
           <div>
-            <div className="foot-brand">Adeyemi Okafor</div>
+            <div className="foot-brand">Alabi Isaac</div>
             <p>Architectural designer working across design, visualization and technical documentation.</p>
           </div>
           <div className="footer-links">
@@ -12,11 +12,11 @@ export default function Footer() {
           </div>
           <div className="footer-contact">
             <span>Lagos / Nigeria</span>
-            <a href="mailto:hello@adeyemiokafor.design">hello@adeyemiokafor.design</a>
+            <a href="mailto:hello@alabiisaac.design">hello@alabiisaac.design</a>
           </div>
         </div>
         <div className="foot-bottom">
-          <span>© 2026 Adeyemi Okafor</span>
+          <span>© 2026 Alabi Isaac</span>
           <span>Architecture · Visualization · Documentation</span>
         </div>
       </div>

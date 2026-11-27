@@ -17,7 +17,7 @@ export default function Contact() {
       '',
       data.get('message'),
     ].join('\n');
-    window.location.href = `mailto:hello@adeyemiokafor.design?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:hello@alabiisaac.design?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setSent(true);
   };
 
@@ -33,7 +33,7 @@ export default function Contact() {
           <div className="contact-copy reveal">
             <p className="lead">A project does not need to be fully defined before the conversation starts. Share what you know — type, location, scope and what you are trying to achieve.</p>
             <div className="contact-lines">
-              <a href="mailto:hello@adeyemiokafor.design"><span>Email</span>hello@adeyemiokafor.design</a>
+              <a href="mailto:hello@alabiisaac.design"><span>Email</span>hello@alabiisaac.design</a>
               <a href="https://wa.me/2340000000000" target="_blank" rel="noreferrer"><span>WhatsApp</span>Start a chat ↗</a>
               <div><span>Based in</span>Lagos, Nigeria</div>
             </div>
