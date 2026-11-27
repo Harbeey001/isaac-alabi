@@ -11,7 +11,7 @@ export default function Footer() {
             <a href="#work">Projects</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
           </div>
           <div className="footer-contact">
-            <span>Lagos / Nigeria</span>
+            <span>Ogbomoso / Nigeria</span>
             <a href="mailto:hello@alabiisaac.design">hello@alabiisaac.design</a>
           </div>
         </div>
